@@ -28,9 +28,10 @@ figure{margin:0;border:1px solid #303030;background:linear-gradient(125deg,#1919
 figcaption{display:flex;align-items:center;gap:15px;font-weight:bold;font-size:17px}
 figcaption:before{content:attr(data-initials);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#272727;border:1px solid #444;color:#eee;font-size:14px}
 blockquote{margin:28px 0 0;color:#ddd;font-size:clamp(18px,1.55vw,25px);line-height:1.55;letter-spacing:-.015em}
-#reviews .actions{justify-content:space-between}
+#reviews .actions{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+#reviews .actions a{padding-inline:8px;width:100%;justify-content:center;text-align:center}
+@media(max-width:760px){#reviews .actions{grid-template-columns:1fr;gap:12px}}
 #reviews .btn{border:1px solid #777;background:transparent;color:white}
-#reviews .map{color:#bbb}
 @media(max-width:760px){
 html{--pad:clamp(16px,5.4vw,36px);-webkit-text-size-adjust:100%}
 header{height:auto;flex-wrap:wrap;padding-top:10px;row-gap:8px;border:0}
@@ -109,7 +110,7 @@ main p{font-size:15px;margin-bottom:16px}
 <figure><figcaption data-initials="MM">Masha Masha</figcaption><blockquote>Молодой человек, быстро справился с проблемой, хотя оказалось все не так однозначно.</blockquote></figure>
 <figure><figcaption data-initials="ДЮ">Данил Юрьев</figcaption><blockquote>Прекрасный человек, к тому же большой профессионал</blockquote></figure>
 </div>
-<div class="actions"><a class="btn" href="https://2gis.ru/irkutsk/firm/70000001006209566/tab/reviews" target="_blank" rel="noopener">Посмотреть больше в 2ГИС</a><a class="map" href="https://yandex.ru/maps/org/16582047823/reviews/" target="_blank" rel="noopener">Читать оригиналы на Яндекс Картах</a></div>
+<div class="actions"><a class="btn" href="https://2gis.ru/irkutsk/firm/70000001006209566/tab/reviews" target="_blank" rel="noopener">Посмотреть больше в 2ГИС</a><a class="btn" href="https://yandex.ru/maps/org/16582047823/reviews/" target="_blank" rel="noopener">Посмотреть больше в Яндекс Картах</a></div>
 </section>
 <footer><a class="brand" href="#"><i></i><div>EVGEN<span>SHIN</span></div></a><a href="#">Наверх ↑</a><a href="https://2gis.ru/irkutsk/firm/70000001006209566/tab/reviews">Отзывы в 2ГИС</a></footer>
 <script>document.querySelectorAll('.row a').forEach(link=>link.onclick=()=>document.querySelector(link.hash).open=true)</script></html>
