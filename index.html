@@ -1,6 +1,6 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EvgenShin — Шиномонтаж в Иркутске — Берёзовая Роща</title>
-<link rel="preload" href="headings.woff" as="font" type="font/woff" crossorigin><style>
+<link rel="preload" href="headings.woff" as="font" type="font/woff" crossorigin><meta name="theme-color" content="#000000"><style>main .pin,header .phone{display:none}
 @font-face{font-family:O;src:url(headings.woff),url(oswald.ttf);font-display:swap}*{box-sizing:border-box}html{scroll-behavior:smooth;background:#090909;color:#fafafa;font:16px Arial,sans-serif;--pad:6vw}body{margin:0}a{color:inherit;text-decoration:none}a:hover{opacity:.73}header,nav,.btn,.brand,.row,footer,summary{display:flex;align-items:center;justify-content:space-between}header{height:88px;margin:0 var(--pad);border-bottom:1px solid #ffffff36;position:relative;z-index:1;font-size:14px}nav{gap:3vw}.brand{font:bold italic 25px Arial;letter-spacing:-1.6px;gap:12px}.brand i{background:repeating-linear-gradient(90deg,white 0 8px,transparent 8px 12px);width:32px;height:24px;transform:skew(-24deg)}.brand span{color:#999}.btn{width:max-content;gap:28px;padding:0 25px;height:57px;background:white;color:#101010;border-radius:4px;font-size:15px;font-weight:bold}header .btn{border:1px solid #ffffff80;background:none;color:white;height:42px;font-size:14px;padding:0 18px;gap:16px}
 .hero{position:relative;isolation:isolate;background:black}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0009,transparent 24%,transparent 77%,#0007),linear-gradient(90deg,#000 5%,#000b 35%,transparent 66%),url(wheel.webp) right center/auto 100% no-repeat}
 main{padding:0 var(--pad);height:clamp(530px,45vw,810px);display:flex;flex-direction:column;justify-content:center;align-items:start}
@@ -33,16 +33,25 @@ blockquote{margin:28px 0 0;color:#ddd;font-size:clamp(18px,1.55vw,25px);line-hei
 #reviews .map{color:#bbb}
 @media(max-width:760px){
 html{--pad:clamp(16px,5.4vw,36px);-webkit-text-size-adjust:100%}
-header{height:auto;flex-wrap:wrap;padding-top:12px;row-gap:6px}
+header{height:auto;flex-wrap:wrap;padding-top:10px;row-gap:8px;border:0}
+header .btn{border:none;background:none;padding:0;gap:7px;letter-spacing:-.3px}
+header .phone{display:block;width:16px;height:16px}
+nav{border-block:1px solid #292929;color:#ddd;font-size:14px}
+nav a{position:relative}
+nav a+a:before{content:"";position:absolute;left:0;height:12px;width:1px;background:#383838}
 .brand{font-size:clamp(17px,5vw,22px);gap:8px;letter-spacing:-1px;min-height:44px}
 .brand i{width:26px;height:20px;background:repeating-linear-gradient(90deg,white 0 6px,transparent 6px 10px)}
-header .btn{font-size:clamp(13px,3.55vw,16px);height:44px;padding:0 12px;white-space:nowrap}
+header .btn{font-size:clamp(13px,3.55vw,16px);height:44px;white-space:nowrap}
 nav{order:3;width:100%;gap:0}
 nav a,footer a,.map{display:flex;align-items:center;min-height:48px}
-nav a{flex:1}nav a:nth-child(2){justify-content:center}nav a:last-child{justify-content:end}
+nav a{flex:1;justify-content:center}
 .hero:before{display:none}
 main{height:auto;justify-content:start;padding-top:clamp(28px,5svh,48px)}
-main:after{content:"";width:100vw;margin-left:calc(-1 * var(--pad));height:clamp(240px,44svh,94vw);max-height:460px;margin-top:-32px;z-index:-1;background:linear-gradient(black,transparent 35%,transparent 90%,#101010),url(wheel.webp) right bottom/cover no-repeat}
+main{position:relative}
+main:after{content:"";width:100vw;margin-left:calc(-1 * var(--pad));height:clamp(275px,48svh,min(104vw,470px));margin-top:-28px;z-index:-1;background:linear-gradient(black,transparent 28%,transparent 58%,#0007 83%,#101010),url(wheel.webp) 94% bottom/cover no-repeat}
+main .btn{position:absolute;bottom:clamp(24px,4svh,40px);left:50%;transform:translateX(-50%);width:max-content;max-width:92%;border-radius:40px;padding:0 25px;gap:10px;background:#ffffffea;border:1px solid #fff;box-shadow:0 5px 25px #0006;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+main .pin{display:block;width:20px;height:20px;stroke-width:1.9}
+main .btn:active{transform:translateX(-50%) scale(.97)}
 h1{font-size:15vw;margin:14px 0 18px}
 small{font-size:11px;gap:10px;letter-spacing:1.55px}
 small:before{width:26px}
@@ -71,20 +80,20 @@ footer .brand{width:100%;justify-content:start}
 }
 @media(max-width:540px){
 .actions{flex-direction:column;align-items:stretch;gap:4px}
-.actions a,main .btn{width:100%;justify-content:center;gap:12px}
+.actions a{width:100%;justify-content:center;gap:12px}
 #reviews .btn{font-size:14px;padding:0 10px}
 }
 @media(max-width:360px){main br{display:none}main p{max-width:29ch}}
 @media(max-height:500px) and (orientation:landscape) and (max-width:960px){
 main{height:auto;padding-block:26px}
-main:after{display:none}
+main:after{display:none}main .btn,main .btn:active{position:static;transform:none}
 .hero:before{display:block;background:linear-gradient(90deg,black 10%,#000b 45%,transparent),url(wheel.webp) right bottom/auto 84% no-repeat}
 h1{font-size:9vw;margin:12px 0}
 main p{font-size:15px;margin-bottom:16px}
 }
 </style>
-<div class="hero"><header><a class="brand" href="#"><i></i><div>EVGEN<span>SHIN</span></div></a><nav><a href="#services">Услуги</a><a href="#contact">Контакты</a><a href="#reviews">Отзывы</a></nav><a class="btn" href="tel:+79247194885">+7 924 719-48-85</a></header>
-<main><small>Иркутск   /   Круглосуточно</small><h1>Шиномонтаж</h1><p>Сезонная замена шин, балансировка <br>и ремонт колёс на Берёзовой Роще.</p><a class="btn" href="https://yandex.ru/maps/?rtext=~52.264353,104.227349&amp;rtt=auto">Построить маршрут</a></main></div>
+<div class="hero"><header><a class="brand" href="#"><i></i><div>EVGEN<span>SHIN</span></div></a><nav><a href="#services">Услуги</a><a href="#contact">Контакты</a><a href="#reviews">Отзывы</a></nav><a class="btn" href="tel:+79247194885"><svg class="phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-5 2C9 19 5 15 3 8Q2 3 5 3Z"/></svg>+7 924 719-48-85</a></header>
+<main><small>Иркутск   /   Круглосуточно</small><h1>Шиномонтаж</h1><p>Сезонная замена шин, балансировка <br>и ремонт колёс на Берёзовой Роще.</p><a class="btn" href="https://yandex.ru/maps/?rtext=~52.264353,104.227349&amp;rtt=auto"><svg class="pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Построить маршрут</a></main></div>
 <div class="row">
 <a href="#change"><svg viewBox="0 0 48 48"><ellipse cx="20" cy="24" rx="14" ry="20"/><ellipse cx="20" cy="24" rx="9" ry="14"/><path d="M20 4h8a14 20 0 0 1 0 40h-8M30 7l5 1m-2 5 6 1m-5 6 7 1m-7 6 7 1m-9 6 7 1m-10 5 6 1"/></svg>Замена шин</a>
 <a href="#balance"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="4"/><path d="M24 1v10m0 26v10M1 24h10m26 0h10"/></svg>Балансировка</a>
