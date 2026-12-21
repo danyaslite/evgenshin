@@ -94,6 +94,15 @@ main p{font-size:15px;margin-bottom:16px}
 }
 
 :root{--accent:#70aaff;--accent-soft:#1a2c43;--line-blue:#304b70}
+#services{background:linear-gradient(105deg,#101a29,#0a0a0a 28%,#0a0a0a 72%,#101a29)}
+@media(max-width:760px){
+.row{background:linear-gradient(105deg,#142238,#101317 22%,#101317 78%,#142238);border-block-color:#304b70}
+.row a+a{border-color:#30415a}
+#services{background:linear-gradient(105deg,#111c2c,#090a0d 22%,#090a0d 78%,#111c2c)}
+#services details{border-color:#30415a}
+main:after{background:radial-gradient(ellipse at 2% 48%,#14284466,transparent 36%),radial-gradient(ellipse at 98% 52%,#14284466,transparent 36%),linear-gradient(black,transparent 28%,transparent 58%,#0007 83%,#101010),url(wheel.webp) 94% bottom/cover no-repeat}
+}
+
 header .btn{border-color:#385273;color:#e3efff}
 header .btn:hover{border-color:var(--accent)}
 .brand span{color:#8aaed8}
