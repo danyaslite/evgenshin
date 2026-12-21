@@ -93,62 +93,77 @@ h1{font-size:9vw;margin:12px 0}
 main p{font-size:15px;margin-bottom:16px}
 }
 
-:root{--accent:#70aaff;--accent-soft:#1a2c43;--line-blue:#304b70}
-header .btn{color:#fff}
-.row{background:linear-gradient(110deg,#142c48,#1a3454 50%,#142c48)}
-.row a+a{border-color:#426080}
-.row a svg{color:#c3dcff}
-.prep{position:relative;overflow:hidden;background:linear-gradient(110deg,#13253a,#182e49 50%,#13253a);border-block:1px solid #304b70}
-.prep small{color:#a8caff}
-.prep h2{max-width:12ch}
-.prep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.prep-card{padding:22px;border:1px solid #456080;border-radius:10px;background:#0d1724aa}
-.prep-card b{display:block;color:#e4efff;font-size:17px;margin-bottom:8px}
-.prep-card p{color:#b9c9dc;font-size:15px;margin:0}
-.prep-num{color:#83b6fa;font:18px O,Arial,sans-serif;display:block;margin-bottom:14px}
-@media(max-width:760px){.prep{background:linear-gradient(105deg,#13253a,#172c45 50%,#13253a)}.prep-grid{grid-template-columns:1fr;gap:10px}.prep-card{padding:17px}.prep-card p{font-size:14px}.prep h2{max-width:none}}
 
-#services{background:linear-gradient(105deg,#101a29,#0a0a0a 28%,#0a0a0a 72%,#101a29)}
+:root{--accent:#78adf4;--ink:#090d13;--blue:#142b49;--blue-mid:#1a385c;--blue-line:#35577e;--text:#f4f6fa;--muted:#b4bdc9}
+html,body{background:var(--ink);color:var(--text)}
+.hero{background:#080b10}
+.hero:before{background:linear-gradient(90deg,#080b10 1%,#080b10d9 35%,transparent 73%),linear-gradient(0deg,#080b10a6,transparent 30%),url(wheel.webp) right center/auto 100% no-repeat}
+header{border-color:#ffffff20}
+header .btn{color:#fff;border-color:#58749a}
+.brand span{color:#a7bfdc}
+nav a:hover,footer a:hover,.map:hover{color:#b4d2ff}
+nav a:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+h1,h2{letter-spacing:-.03em}
+p{color:var(--muted)}
+main small{color:#c0d0e4}
+.row{background:var(--blue);border-block:1px solid var(--blue-line)}
+.row a{border-color:#517096}
+.row a svg{color:#e1edff}
+.row a:hover{color:#fff}
+.row a:hover svg{color:#fff}
+#services{background:var(--ink)}
+#services details{border-color:#29415e}
+#services details:last-child{border-bottom:1px solid #29415e}
+#services summary{color:#edf3fb}
+#services summary:before{content:none}
+#services summary:after{color:#8eb8ef}
+#services details[open] summary{color:#a8ccff}
+#services details p{color:#c2cbd8}
+.prep{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;background:linear-gradient(115deg,#11233a,#19375c 52%,#11233a);border-block:1px solid #35577e}
+.prep-head h2{max-width:12ch;margin:18px 0 0;font-size:clamp(34px,4.2vw,64px)}
+
+.prep-copy p{font-size:clamp(17px,1.5vw,21px);color:#e0e9f5;max-width:42ch}
+.prep-call{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid #a9cbf6;border-radius:4px;background:#d9eaff;color:#10243d;font-weight:700}
+.prep-call:hover{background:#fff;opacity:1}
+#contact{background:#101820;border-color:#2b4667}
+#contact:before{inset:0;background:linear-gradient(90deg,#101820,#101820b8 35%,#10182024),url(wheel.webp) 62% 35%/215% auto no-repeat;opacity:.5}
+#contact p{color:#d4deeb}
+#contact .btn{background:#1b3c63;border:1px solid #5b7fa8;color:#fff}
+#reviews{background:#0b111a;border-color:#2c4667}
+figure{background:#111b28;border-color:#304967;border-radius:8px}
+figcaption:before{background:#1b2c42;border-color:#4b6b92;color:#e5f0ff}
+blockquote{color:#e0e6ee}
+#reviews .btn{border-color:#4b6f9c;color:#edf5ff;background:#15263a;border-radius:4px}
+#reviews .btn:hover{border-color:#92bdf4;background:#1a3454}
+footer{background:#080c12;border-top:1px solid #1e324a}
+footer .brand span{color:#8eabc9}
+main .btn{background:#e4efff;color:#10223a;border-color:#d6e7ff;box-shadow:0 8px 25px #0008}
+main .pin{color:#294c77}
 @media(max-width:760px){
-.row{background:linear-gradient(105deg,#142238,#101317 22%,#101317 78%,#142238);border-block-color:#304b70}
-.row a+a{border-color:#30415a}
-#services{background:linear-gradient(105deg,#111c2c,#090a0d 22%,#090a0d 78%,#111c2c)}
-#services details{border-color:#30415a}
-main:after{background:radial-gradient(ellipse at 2% 48%,#14284466,transparent 36%),radial-gradient(ellipse at 98% 52%,#14284466,transparent 36%),linear-gradient(black,transparent 28%,transparent 58%,#0007 83%,#101010),url(wheel.webp) 94% bottom/cover no-repeat}
+.hero:before{display:none}
+main:after{background:linear-gradient(#080b10,transparent 24%,transparent 62%,#080b10a6 88%,#101820),url(wheel.webp) 94% bottom/cover no-repeat}
+main .btn{background:#e4efff;color:#10223a;border-color:#d6e7ff}
+.row{background:var(--blue);border-color:#42658f}
+.row a+a{border-color:#52739a}
+.prep{grid-template-columns:1fr;gap:18px;background:linear-gradient(110deg,#122845,#19375b 50%,#122845)}
+.prep-head h2{max-width:15ch;font-size:clamp(32px,9vw,44px)}
+.prep-copy p{font-size:16px;margin-bottom:16px}
+.prep-call{width:100%}
+#contact:before{left:0;background:linear-gradient(90deg,#101820a6,#10182040),url(wheel.webp) center/cover no-repeat;opacity:.35}
 }
-
-header .btn{border-color:#385273;color:#e3efff}
-header .btn:hover{border-color:var(--accent)}
-.brand span{color:#8aaed8}
-.brand i{background:repeating-linear-gradient(90deg,#dcecff 0 8px,transparent 8px 12px)}
-nav a:hover,footer a:hover,.map:hover{color:#a7caff}nav a:active{color:var(--accent)}
-nav a:focus-visible, a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.row{border-color:#243448}
-.row a{border-color:#2a3a4d}
-.row a svg{color:#aac9f0}
-.row a:hover svg{color:var(--accent)}
-details,details:last-child{border-color:#29394d}
-summary:before{color:#8daed6}
-summary:after{color:#8daed6}details[open] summary{color:#d8e8ff}details[open] summary:after{color:var(--accent)}
-#contact{border-color:#23354a}
-#reviews{border-color:#243448}
-figure{border-color:#2b3d54;background:linear-gradient(125deg,#1a2532,#111820)}
-figcaption:before{background:#1b2939;border-color:#344b67;color:#d9eaff}
-#reviews .btn{border-color:#536b88;color:#e6f0ff;background:linear-gradient(145deg,#172331,#11171f)}
-#reviews .btn:hover{border-color:#86afe3;background:#1a293a}
-main .btn .pin{color:#344c6b}
+@media(max-width:540px){.quotes{gap:12px}figure{padding:22px;border-radius:8px}blockquote{margin-top:18px}}
 </style>
 <div class="hero"><header><a class="brand" href="#"><i></i><div>EVGEN<span>SHIN</span></div></a><nav><a href="#services">Услуги</a><a href="#contact">Контакты</a><a href="#reviews">Отзывы</a></nav><a class="btn" href="tel:+79247194885"><svg class="phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-5 2C9 19 5 15 3 8Q2 3 5 3Z"/></svg>+7 924 719-48-85</a></header>
-<main><small>Иркутск   /   Круглосуточно</small><h1>Шиномонтаж</h1><p>Сезонная замена шин, балансировка <br>и ремонт колёс на Берёзовой Роще.</p><a class="btn" href="https://yandex.ru/maps/?rtext=~52.264353,104.227349&amp;rtt=auto"><svg class="pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Построить маршрут</a></main></div>
+<main><small>Иркутск · Берёзовая Роща</small><h1>Шиномонтаж</h1><p>Шины, балансировка и ремонт колёс. Работаем круглосуточно.</p><a class="btn" href="https://yandex.ru/maps/?rtext=~52.264353,104.227349&amp;rtt=auto"><svg class="pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Построить маршрут</a></main></div>
 <div class="row">
 <a href="#change"><svg viewBox="0 0 48 48"><ellipse cx="20" cy="24" rx="14" ry="20"/><ellipse cx="20" cy="24" rx="9" ry="14"/><path d="M20 4h8a14 20 0 0 1 0 40h-8M30 7l5 1m-2 5 6 1m-5 6 7 1m-7 6 7 1m-9 6 7 1m-10 5 6 1"/></svg>Замена шин</a>
 <a href="#balance"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="4"/><path d="M24 1v10m0 26v10M1 24h10m26 0h10"/></svg>Балансировка</a>
 <a href="#repair"><svg viewBox="0 0 48 48"><path d="M42 8l-9 9-5-5 9-9a12 12 0 0 0-15 15L5 35a6 6 0 0 0 8 8l17-17A12 12 0 0 0 42 8Z"/><circle cx="10" cy="38" r="2"/></svg>Ремонт шин</a></div>
-<section class="prep" aria-labelledby="prep-title"><small>Быстрый визит</small><h2 id="prep-title">Перед визитом</h2><div class="prep-grid"><article class="prep-card"><span class="prep-num">01</span><b>Посмотрите размер шин</b><p>Он указан на боковине, например 205/55 R16. Так мастеру будет проще сориентировать вас по работе.</p></article><article class="prep-card"><span class="prep-num">02</span><b>Уточните комплект</b><p>Скажите, шины уже собраны на дисках или их нужно переставить.</p></article><article class="prep-card"><span class="prep-num">03</span><b>Опишите проблему</b><p>При ремонте расскажите, где колесо теряет давление или когда появилась вибрация.</p></article></div></section>
+<section class="prep" aria-labelledby="prep-title"><div class="prep-head"><h2 id="prep-title">Перед звонком</h2></div><div class="prep-copy"><p>При звонке назовите размер шин — например, 205/55 R16 — и уточните, собран ли комплект на дисках.</p><a class="prep-call" href="tel:+79247194885">Позвонить и уточнить</a></div></section>
 <section id="services"><h2>Услуги</h2><div>
-<details id="change"><summary data-index="01">Сезонная замена шин</summary><p>Для расчёта стоимости назовите размер шин и уточните, собран ли второй комплект на дисках. Размер указан на боковине шины, например 205/55 R16.</p></details>
-<details id="balance"><summary data-index="02">Балансировка колёс</summary><p>Если на скорости появилась вибрация руля, стоит проверить балансировку. На стенде мастер определит дисбаланс и подберёт грузики.</p></details>
-<details id="repair"><summary data-index="03">Ремонт шин</summary><p>Если колесо теряет давление, мастер проверит протектор, вентиль и прилегание шины к диску. Возможность ремонта зависит от места и размера повреждения.</p></details></div></section>
+<details id="change"><summary >Сезонная замена шин</summary><p>При звонке назовите размер с боковины шины, например 205/55 R16, и уточните, собран ли комплект на дисках.</p></details>
+<details id="balance"><summary >Балансировка колёс</summary><p>Опишите, когда появляется вибрация. Мастер проверит колёса и подскажет, нужна ли балансировка.</p></details>
+<details id="repair"><summary >Ремонт шин</summary><p>Если колесо спускает, расскажите, как быстро падает давление и где заметили повреждение.</p></details></div></section>
 <section id="contact"><small>Иркутск</small><h2>Берёзовая Роща, 30/6</h2><p>Работаем круглосуточно, без выходных</p><div class="actions"><a class="btn" href="tel:+79247194885">+7 (924) 719-48-85</a><a class="map" href="https://2gis.ru/irkutsk/firm/70000001006209566?m=104.227349%2C52.264353%2F21">Открыть в 2ГИС</a></div></section>
 <section id="reviews" aria-labelledby="reviews-title">
 <h2 id="reviews-title">Отзывы</h2>
