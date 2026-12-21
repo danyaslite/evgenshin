@@ -95,7 +95,7 @@ main p{font-size:15px;margin-bottom:16px}
 
 
 
-.entry{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,88px);align-items:center;background:linear-gradient(110deg,#0d1622,#101820 50%,#0d1622);border-block:1px solid #2b4667}
+.entry{display:block;background:linear-gradient(110deg,#0d1622,#101820 50%,#0d1622);border-block:1px solid #2b4667}
 .entry-info{max-width:480px}
 .entry-label{font-size:12px;letter-spacing:1.6px;color:#a8caff;margin:0 0 18px}
 .entry h2{font-size:clamp(38px,4.4vw,70px);margin:0 0 20px;max-width:10ch}
@@ -104,9 +104,9 @@ main p{font-size:15px;margin-bottom:16px}
 .entry-route{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border:1px solid #6f9bd0;background:#1a3658;color:#fff;border-radius:4px;font-weight:700}
 .entry-route:hover{background:#244a76;opacity:1}
 .entry-map{position:relative;min-height:320px;height:clamp(320px,34vw,500px);overflow:hidden;border:1px solid #42648b;border-radius:8px;background:#121c29}
-.entry-map iframe{width:100%;height:100%;border:0;filter:saturate(.8) contrast(1.02)}
+.entry-map iframe{width:100%;height:100%;border:0}
 .map-pin{display:none}
-@media(max-width:760px){.entry{grid-template-columns:1fr;gap:22px}.entry h2{max-width:12ch;font-size:clamp(36px,10vw,50px)}.entry-map{height:clamp(290px,78vw,400px);min-height:290px}.entry-route{width:100%}}
+@media(max-width:760px){.entry-map{height:clamp(290px,78vw,400px);min-height:290px}}
 :root{--accent:#78adf4;--ink:#090d13;--blue:#142b49;--blue-mid:#1a385c;--blue-line:#35577e;--text:#f4f6fa;--muted:#b4bdc9}
 html,body{background:var(--ink);color:var(--text)}
 .hero{background:#080b10}
@@ -179,7 +179,7 @@ main .btn{background:#e4efff;color:#10223a;border-color:#d6e7ff}
 <details id="repair"><summary >Ремонт шин</summary><p>Если колесо спускает, расскажите, как быстро падает давление и где заметили повреждение.</p></details></div></section>
 
 <section id="contact"><small>Иркутск</small><h2>Берёзовая Роща, 30/6</h2><p>Работаем круглосуточно, без выходных</p><div class="actions"><a class="btn" href="tel:+79247194885">+7 (924) 719-48-85</a><a class="map" href="https://2gis.ru/irkutsk/firm/70000001006209566?m=104.227349%2C52.264353%2F21">Открыть в 2ГИС</a></div></section>
-<section id="entry" class="entry entry-map-only" aria-labelledby="entry-title"><h2 id="entry-title">Въезд к мастерской</h2><div class="entry-map"><iframe title="Карта проезда к мастерской EvgenShin в 2ГИС" src="https://2gis.ru/irkutsk/firm/70000001006209566?m=104.227349%2C52.264353%2F21" loading="lazy" referrerpolicy="no-referrer"></iframe></div></section>
+<section id="entry" class="entry entry-map-only" aria-label="Карта с расположением шиномонтажа"><div class="entry-map"><iframe title="Карта с точкой шиномонтажа EvgenShin" src="https://www.openstreetmap.org/export/embed.html?bbox=104.221349%2C52.261353%2C104.233349%2C52.267353%26layer=mapnik%26marker=52.264353%2C104.227349" loading="lazy"></iframe></div></section>
 <section id="reviews" aria-labelledby="reviews-title">
 <h2 id="reviews-title">Отзывы</h2>
 <div class="quotes">
