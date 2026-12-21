@@ -94,6 +94,20 @@ main p{font-size:15px;margin-bottom:16px}
 }
 
 :root{--accent:#70aaff;--accent-soft:#1a2c43;--line-blue:#304b70}
+header .btn{color:#fff}
+.row{background:linear-gradient(110deg,#142c48,#1a3454 50%,#142c48)}
+.row a+a{border-color:#426080}
+.row a svg{color:#c3dcff}
+.prep{position:relative;overflow:hidden;background:linear-gradient(110deg,#13253a,#182e49 50%,#13253a);border-block:1px solid #304b70}
+.prep small{color:#a8caff}
+.prep h2{max-width:12ch}
+.prep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.prep-card{padding:22px;border:1px solid #456080;border-radius:10px;background:#0d1724aa}
+.prep-card b{display:block;color:#e4efff;font-size:17px;margin-bottom:8px}
+.prep-card p{color:#b9c9dc;font-size:15px;margin:0}
+.prep-num{color:#83b6fa;font:18px O,Arial,sans-serif;display:block;margin-bottom:14px}
+@media(max-width:760px){.prep{background:linear-gradient(105deg,#13253a,#172c45 50%,#13253a)}.prep-grid{grid-template-columns:1fr;gap:10px}.prep-card{padding:17px}.prep-card p{font-size:14px}.prep h2{max-width:none}}
+
 #services{background:linear-gradient(105deg,#101a29,#0a0a0a 28%,#0a0a0a 72%,#101a29)}
 @media(max-width:760px){
 .row{background:linear-gradient(105deg,#142238,#101317 22%,#101317 78%,#142238);border-block-color:#304b70}
@@ -130,6 +144,7 @@ main .btn .pin{color:#344c6b}
 <a href="#change"><svg viewBox="0 0 48 48"><ellipse cx="20" cy="24" rx="14" ry="20"/><ellipse cx="20" cy="24" rx="9" ry="14"/><path d="M20 4h8a14 20 0 0 1 0 40h-8M30 7l5 1m-2 5 6 1m-5 6 7 1m-7 6 7 1m-9 6 7 1m-10 5 6 1"/></svg>Замена шин</a>
 <a href="#balance"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="4"/><path d="M24 1v10m0 26v10M1 24h10m26 0h10"/></svg>Балансировка</a>
 <a href="#repair"><svg viewBox="0 0 48 48"><path d="M42 8l-9 9-5-5 9-9a12 12 0 0 0-15 15L5 35a6 6 0 0 0 8 8l17-17A12 12 0 0 0 42 8Z"/><circle cx="10" cy="38" r="2"/></svg>Ремонт шин</a></div>
+<section class="prep" aria-labelledby="prep-title"><small>Быстрый визит</small><h2 id="prep-title">Перед визитом</h2><div class="prep-grid"><article class="prep-card"><span class="prep-num">01</span><b>Посмотрите размер шин</b><p>Он указан на боковине, например 205/55 R16. Так мастеру будет проще сориентировать вас по работе.</p></article><article class="prep-card"><span class="prep-num">02</span><b>Уточните комплект</b><p>Скажите, шины уже собраны на дисках или их нужно переставить.</p></article><article class="prep-card"><span class="prep-num">03</span><b>Опишите проблему</b><p>При ремонте расскажите, где колесо теряет давление или когда появилась вибрация.</p></article></div></section>
 <section id="services"><h2>Услуги</h2><div>
 <details id="change"><summary data-index="01">Сезонная замена шин</summary><p>Для расчёта стоимости назовите размер шин и уточните, собран ли второй комплект на дисках. Размер указан на боковине шины, например 205/55 R16.</p></details>
 <details id="balance"><summary data-index="02">Балансировка колёс</summary><p>Если на скорости появилась вибрация руля, стоит проверить балансировку. На стенде мастер определит дисбаланс и подберёт грузики.</p></details>
