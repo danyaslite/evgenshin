@@ -94,6 +94,19 @@ main p{font-size:15px;margin-bottom:16px}
 }
 
 
+
+.entry{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,88px);align-items:center;background:linear-gradient(110deg,#0d1622,#101820 50%,#0d1622);border-block:1px solid #2b4667}
+.entry-info{max-width:480px}
+.entry-label{font-size:12px;letter-spacing:1.6px;color:#a8caff;margin:0 0 18px}
+.entry h2{font-size:clamp(38px,4.4vw,70px);margin:0 0 20px;max-width:10ch}
+.entry-address{font-size:20px;color:#f1f5fb;margin-bottom:10px}
+.entry-note{font-size:16px;margin-bottom:22px}
+.entry-route{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border:1px solid #6f9bd0;background:#1a3658;color:#fff;border-radius:4px;font-weight:700}
+.entry-route:hover{background:#244a76;opacity:1}
+.entry-map{position:relative;min-height:320px;height:clamp(320px,34vw,500px);overflow:hidden;border:1px solid #42648b;border-radius:8px;background:#121c29}
+.entry-map iframe{width:100%;height:100%;border:0;filter:saturate(.8) contrast(1.02)}
+.map-pin{display:none}
+@media(max-width:760px){.entry{grid-template-columns:1fr;gap:22px}.entry h2{max-width:12ch;font-size:clamp(36px,10vw,50px)}.entry-map{height:clamp(290px,78vw,400px);min-height:290px}.entry-route{width:100%}}
 :root{--accent:#78adf4;--ink:#090d13;--blue:#142b49;--blue-mid:#1a385c;--blue-line:#35577e;--text:#f4f6fa;--muted:#b4bdc9}
 html,body{background:var(--ink);color:var(--text)}
 .hero{background:#080b10}
@@ -153,13 +166,16 @@ main .btn{background:#e4efff;color:#10223a;border-color:#d6e7ff}
 }
 @media(max-width:540px){.quotes{gap:12px}figure{padding:22px;border-radius:8px}blockquote{margin-top:18px}}
 </style>
-<div class="hero"><header><a class="brand" href="#"><i></i><div>EVGEN<span>SHIN</span></div></a><nav><a href="#services">Услуги</a><a href="#contact">Контакты</a><a href="#reviews">Отзывы</a></nav><a class="btn" href="tel:+79247194885"><svg class="phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-5 2C9 19 5 15 3 8Q2 3 5 3Z"/></svg>+7 924 719-48-85</a></header>
+<div class="hero"><header><a class="brand" href="#"><i></i><div>EVGEN<span>SHIN</span></div></a><nav><a href="#services">Услуги</a><a href="#entry">Въезд</a><a href="#contact">Контакты</a><a href="#reviews">Отзывы</a></nav><a class="btn" href="tel:+79247194885"><svg class="phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-5 2C9 19 5 15 3 8Q2 3 5 3Z"/></svg>+7 924 719-48-85</a></header>
 <main><small>Иркутск · Берёзовая Роща</small><h1>Шиномонтаж</h1><p>Шины, балансировка и ремонт колёс. Работаем круглосуточно.</p><a class="btn" href="https://yandex.ru/maps/?rtext=~52.264353,104.227349&amp;rtt=auto"><svg class="pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Построить маршрут</a></main></div>
 <div class="row">
 <a href="#change"><svg viewBox="0 0 48 48"><ellipse cx="20" cy="24" rx="14" ry="20"/><ellipse cx="20" cy="24" rx="9" ry="14"/><path d="M20 4h8a14 20 0 0 1 0 40h-8M30 7l5 1m-2 5 6 1m-5 6 7 1m-7 6 7 1m-9 6 7 1m-10 5 6 1"/></svg>Замена шин</a>
 <a href="#balance"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="4"/><path d="M24 1v10m0 26v10M1 24h10m26 0h10"/></svg>Балансировка</a>
 <a href="#repair"><svg viewBox="0 0 48 48"><path d="M42 8l-9 9-5-5 9-9a12 12 0 0 0-15 15L5 35a6 6 0 0 0 8 8l17-17A12 12 0 0 0 42 8Z"/><circle cx="10" cy="38" r="2"/></svg>Ремонт шин</a></div>
-<section class="prep" aria-labelledby="prep-title"><div class="prep-head"><h2 id="prep-title">Есть вопрос по колёсам?</h2></div><div class="prep-copy"><p>При звонке назовите размер шин — например, 205/55 R16 — и уточните, собран ли комплект на дисках.</p><a class="prep-call" href="tel:+79247194885">Позвонить и уточнить</a></div></section>
+<section id="entry" class="entry" aria-labelledby="entry-title">
+<div class="entry-info"><p class="entry-label">КАК НАС НАЙТИ</p><h2 id="entry-title">Въезд к мастерской</h2><p class="entry-address">Иркутск, Берёзовая Роща, 30/6</p><p class="entry-note">Откройте карту, чтобы увидеть точку и построить маршрут до мастерской.</p><a class="entry-route" href="https://2gis.ru/irkutsk/firm/70000001006209566?m=104.227349%2C52.264353%2F21" target="_blank" rel="noopener">Показать маршрут в 2ГИС</a></div>
+<div class="entry-map"><iframe title="Карта проезда к шиномонтажу EvgenShin в 2ГИС" src="https://2gis.ru/irkutsk/firm/70000001006209566?m=104.227349%2C52.264353%2F21" loading="lazy" referrerpolicy="no-referrer"></iframe><span class="map-pin" aria-hidden="true">●</span></div>
+</section>
 <section id="services"><h2>Услуги</h2><div>
 <details id="change"><summary >Сезонная замена шин</summary><p>При звонке назовите размер с боковины шины, например 205/55 R16, и уточните, собран ли комплект на дисках.</p></details>
 <details id="balance"><summary >Балансировка колёс</summary><p>Опишите, когда появляется вибрация. Мастер проверит колёса и подскажет, нужна ли балансировка.</p></details>
